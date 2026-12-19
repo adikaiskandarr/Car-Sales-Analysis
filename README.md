@@ -219,7 +219,7 @@ The Power BI dashboard consists of two main pages.
 
 ### Page 1: Sales Overview
 
-This page provides a high-level summary of the dealership's sales performance.
+The Overview page provides a high-level summary of the dealership's sales performance.
 
 **Key Components**
 
@@ -247,12 +247,13 @@ This page enables users to monitor overall performance and explore sales trends 
 
 ### Page 2: Sales Details
 
-This page provides transaction-level information for more detailed sales analysis.
+The Details page provides transaction-level information for more detailed sales analysis.
 
 **Displayed Information**
 
 - Car ID
 - Date
+- Customer Name
 - Dealer Name
 - Company
 - Color
